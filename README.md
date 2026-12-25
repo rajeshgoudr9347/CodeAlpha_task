@@ -66,7 +66,7 @@ This repository contains the completed Data Science internship tasks for **CodeA
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/kaustubhtripathi-1012/CodeAlpha_Data_Science.git
+   git clone https://github.com/rajeshgoudr9347/CodeAlpha_Data_Science.git
    cd CodeAlpha_Data_Science
    ```
 
